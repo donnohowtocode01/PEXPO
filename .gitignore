@@ -1,0 +1,17 @@
+# Data and generated files
+data/
+models/
+outputs/
+*.keras
+*.h5
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
