@@ -1174,7 +1174,10 @@ def _validated_external_url(value, setting_name):
     return value
 
 
-github_url = _validated_external_url(PROJECT_GITHUB_URL, "PEXPO_GITHUB_URL")
+github_url = _validated_external_url(
+    PROJECT_GITHUB_URL or "https://github.com/donnohowtocode01/PEXPO",
+    "PEXPO_GITHUB_URL",
+)
 download_url = _validated_external_url(PROJECT_DOWNLOAD_URL, "PEXPO_DOWNLOAD_URL")
 
 
